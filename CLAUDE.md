@@ -22,5 +22,6 @@ Circuit : montre (appli Connect IQ) → Garmin Connect sur un téléphone Androi
   puis copier le `.prg` dans `GARMIN/APPS` de la montre branchée en USB.
 
 ## État
-Le code n'a encore jamais été compilé : la première compilation peut demander des corrections mineures.
+- Appli Android : compile sans erreur sur GitHub Actions (`.github/workflows/build-apk.yml`), l'APK est publié en Release à chaque push sur main. Pas encore testée sur le téléphone.
+- Appli montre : jamais compilée, la première compilation peut demander des corrections mineures.
 Guide utilisateur complet : `LISEZMOI.md`.
